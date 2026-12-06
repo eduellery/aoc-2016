@@ -81,9 +81,9 @@ Coverage and other information can be found [here](https://github.com/eduellery/
 
 [Ned Batchelder](https://github.com/nedbat) did an amazing job on his [aoc2016 repo](https://github.com/nedbat/adventofcode2016). I took a lot of "inspiration" from there. :smile:
 
-I also learned stuff from several other developers with much less extent. You can find some amazing people through this event.
+I also learned from several other developers, though to a lesser extent. You can find some amazing people through this event.
 
 [^disclaimer]: **Disclaimer**: I do AoC for fun and to learn new languages and new tricks. Part of my learning process (also for fun, even if I
-already have experience with some language), is to check what other users do and learn things from them. I can't help but incorporate
+already have experience with some language) is to check what other users do and learn things from them. I can't help but incorporate
 their cool, clean, concise ideas into my code. Sometimes their code is *so* much better than mine that I end up replacing my whole code!
-So I *do* come up with answers on my own, but I can't claim being the author of anything here - I'm not tracking what is mine and what I replaced. 🤷🏽‍
+So I *do* come up with answers on my own, but I can't claim to be the author of anything here - I'm not tracking what is mine and what I replaced. 🤷🏽‍
