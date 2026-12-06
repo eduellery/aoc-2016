@@ -1,8 +1,5 @@
 name: Update README ⭐
-on:
-  schedule:
-    - cron: "8 5 2 */4 *"  # Every 4 months, on day 1 at 05:08
-  workflow_dispatch:
+on: workflow_dispatch
 
 jobs:
   update-readme:
