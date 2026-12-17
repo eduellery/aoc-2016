@@ -1,6 +1,6 @@
 # How to Use Breadth-First Search (BFS)
 
-To solve [2016, Day 22](https://adventofcode.com/2016/day/22), an important technique was used: breadth-first search, or simply BFS. In my experience, it is more error-prone to implement than depth-first search (DFS). So let's go through the basics of it.
+To solve [2016, Day 22](https://adventofcode.com/2016/day/22), an important technique was used: breadth-first search, or BFS for short. I tend to make more mistakes implementing it than depth-first search (DFS), so let's go through the basics of it.
 
 ## Initialization
 
@@ -15,13 +15,14 @@ queue = deque([start_node])  # Initialize queue with the start node
 visited = set([start_node])  # Track visited nodes
 ```
 
-The nodes can also be set with a value that changes as we traverse to minimize the path, we can also keep track of the path itself...
+The nodes can also hold a distance value that changes as we traverse them to minimize the path, and we can keep track of the path itself:
 
 ```python
 for value in nodes.values():
     value["dist"] = float("inf")
     value["prev"] = None
-queue = [start]
+nodes[start]["dist"] = 0
+queue = deque([start])
 ```
 
 ## Feeding Next Iteration
@@ -39,23 +40,21 @@ while queue:
             queue.append(neighbor)  # Enqueue for next exploration
 ```
 
-For the other given example, we have to update the values if the node is eligible to be part of a minimal path:
-
+For this second variant, we have to update the values if the neighbor is eligible to be part of a minimal path:
 
 ```python
-if nodes[neighbour]["dist"] > nodes[current]["dist"] + 1:
-    nodes[neighbour]["dist"] = self.nodes[current]["dist"] + 1
-    nodes[neighbour]["prev"] = current
-    queue.append(neighbour)
+if nodes[neighbor]["dist"] > nodes[node]["dist"] + 1:
+    nodes[neighbor]["dist"] = nodes[node]["dist"] + 1
+    nodes[neighbor]["prev"] = node
+    queue.append(neighbor)
 ```
 
 ## Stop Condition
 
 BFS typically stops when either:
 
-The queue is empty, meaning all reachable nodes have been explored.
-
-A specific target node is found (in cases like shortest-path problems).
+* The queue is empty, meaning all reachable nodes have been explored.
+* A specific target node is found (in cases like shortest-path problems).
 
 Example of an early exit condition:
 
