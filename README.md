@@ -27,6 +27,8 @@ I actually started Advent of Code in 2017 using Java. I decided to do the previo
 |---------------------------------------| ---------- | -------- |
 | [2015](https://adventofcode.com/2015) | [eduellery/aoc-2015](https://github.com/eduellery/aoc-2015) | Python | 
 
+Next year will be hosted [here](https://github.com/eduellery/aoc-2017).
+
 ## Problems, Solutions and Blog Posts
 
 | Problem | Solution | Blog Post |
